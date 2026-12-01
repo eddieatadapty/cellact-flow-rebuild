@@ -1,0 +1,92 @@
+{
+ "app": "Secnum",
+ "appstore_id": "1215632082",
+ "domain": "cellact.com",
+ "liveUrl": "https://eddieatadapty.github.io/cellact-flow-rebuild/",
+ "flows": [
+  {
+   "channel": "Meta",
+   "headline": "Keep your Israeli number, wherever you move",
+   "paywall_opens_on": "1500 SMS/MIN, about 50 minutes a day",
+   "note": "their own number shown ready to port, on the call screen from the ad"
+  },
+  {
+   "channel": "Meta",
+   "headline": "An Israeli number, from anywhere in the world",
+   "paywall_opens_on": "the reserved number, 500 SMS + 500 minutes",
+   "note": "today this ad links to store.cellact.nl, not the iPhone app"
+  },
+  {
+   "channel": "App Store listing",
+   "headline": "A second number for work, on the same phone",
+   "paywall_opens_on": "1500 SMS/MIN, with the five-star review and two plain answers",
+   "note": "no ad; working hours set in their Incoming calls screen first"
+  }
+ ],
+ "scope": "flow",
+ "today": {
+  "text": "every install reaches the same Store of plan codes: IL 1500/1500, IL 120/120, Premium",
+  "source": "audit_frames"
+ },
+ "prices": {
+  "monthly": "$6.99 (1500 SMS/MIN), $5.49 (500 SMS + 500 minutes), $4.99 (120 SMS/MIN); ₪29.90, ₪19.90, ₪17.90 in Israel",
+  "yearly": "none",
+  "trial": "none",
+  "source": "App Store listing, US and Israel In-App Purchases"
+ },
+ "asks": [
+  "Who needs to reach your Israeli number?",
+  "What is the Israeli number for?",
+  "When should work calls ring?"
+ ],
+ "paywall": {
+  "headline": "Keep 052-555-0142 ringing abroad",
+  "uses_answers": true
+ },
+ "rebuild": "the answer opens the plan that fits and the paywall says it in minutes a day, after they see their own number",
+ "ideas": [
+  {
+   "n": 1,
+   "title": "Ask what the number is for",
+   "screen": "One question",
+   "outcome": "CR +5–10%"
+  },
+  {
+   "n": 2,
+   "title": "Show their number before any price",
+   "screen": "First win",
+   "outcome": "CR +10–20%"
+  },
+  {
+   "n": 3,
+   "title": "Name the plan in their own words",
+   "screen": "Paywall",
+   "outcome": "CR +10–20% · ARPU +5–10%"
+  },
+  {
+   "n": 4,
+   "title": "Answer the doubts before the price",
+   "screen": "Paywall",
+   "outcome": "CR +5–10%"
+  },
+  {
+   "n": 5,
+   "title": "Catch the close with a smaller plan",
+   "screen": "On close",
+   "outcome": "CR +5–10%"
+  }
+ ],
+ "outcome": {
+  "purchases": "+10–20%",
+  "arpu": "+5–10%"
+ },
+ "languages": [
+  "EN",
+  "HE"
+ ],
+ "ads": {
+  "meta": "2 ads for the Israeli number, 1 Jul–20 Oct 2026, none running; neither linked to the iPhone app",
+  "apple_ads": "no searches for Secnum in the US, 1 Nov–1 Dec 2026",
+  "source": "Meta Ad Library; Atlas ads research refreshed 1 Dec 2026"
+ }
+}
